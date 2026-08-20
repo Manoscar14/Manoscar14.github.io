@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Manos Car | Carros & Motos</title>
+<meta name="description" content="Manos Car — carros e motos em Porto Alegre. Veículos próprios, financiamento e troca.">
+<style>
+:root{--gold:#d6ad36;--gold2:#f4d56b;--black:#070707;--card:#111;--white:#f7f7f7;--muted:#bdbdbd}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Arial,Helvetica,sans-serif;background:var(--black);color:var(--white);line-height:1.5}
+a{text-decoration:none;color:inherit}
+nav{position:sticky;top:0;z-index:20;background:rgba(5,5,5,.96);border-bottom:1px solid var(--gold);display:flex;align-items:center;justify-content:space-between;padding:14px 6%;gap:20px}
+.logo{font-size:24px;font-weight:900;letter-spacing:1px;color:var(--gold)}
+.logo span{display:block;font-size:10px;color:#fff;letter-spacing:3px;text-align:center}
+nav .links{display:flex;gap:22px;font-size:13px;font-weight:bold}
+nav .links a:hover{color:var(--gold)}
+.whatsapp{background:#25d366;color:#061006;padding:11px 17px;border-radius:24px;font-weight:800;white-space:nowrap}
+.hero{min-height:72vh;display:flex;align-items:center;justify-content:center;text-align:center;padding:80px 6%;background:
+radial-gradient(circle at 50% 30%,rgba(214,173,54,.18),transparent 38%),
+linear-gradient(120deg,#070707 30%,#16120a 100%)}
+.hero-inner{max-width:900px}
+.kicker{color:var(--gold2);letter-spacing:5px;font-weight:700;font-size:14px}
+h1{font-size:clamp(48px,9vw,100px);line-height:.95;margin:16px 0;font-weight:950;letter-spacing:-4px}
+h1 em{font-style:normal;color:var(--gold)}
+.hero p{max-width:650px;margin:20px auto;color:#ddd;font-size:18px}
+.buttons{display:flex;justify-content:center;gap:14px;flex-wrap:wrap;margin-top:28px}
+.btn{padding:14px 24px;border:1px solid var(--gold);border-radius:7px;font-weight:800}
+.btn.gold{background:linear-gradient(135deg,var(--gold2),var(--gold));color:#090909;border:none}
+.section{padding:70px 6%;max-width:1250px;margin:auto}
+.title{text-align:center;margin-bottom:35px}
+.title small{color:var(--gold);letter-spacing:3px;font-weight:bold}
+.title h2{font-size:38px;margin-top:8px}
+.benefits{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+.benefit{background:linear-gradient(145deg,#151515,#0d0d0d);border:1px solid #393019;border-radius:12px;padding:25px;text-align:center}
+.icon{font-size:32px;color:var(--gold);margin-bottom:10px}.benefit h3{font-size:16px}.benefit p{font-size:13px;color:var(--muted);margin-top:6px}
+.cars{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.car{background:var(--card);border:1px solid #3d3219;border-radius:14px;overflow:hidden;box-shadow:0 10px 30px rgba(0,0,0,.35)}
+.car-img{height:210px;background:linear-gradient(135deg,#242424,#0b0b0b);display:flex;align-items:center;justify-content:center;color:#888;font-weight:bold;letter-spacing:2px}
+.car-body{padding:20px}.car h3{font-size:20px}.meta{color:#aaa;font-size:13px;margin:8px 0}.price{color:var(--gold2);font-size:25px;font-weight:900;margin:15px 0}
+.car .btn{display:block;text-align:center}
+.cta{margin:20px 6% 70px;border:1px solid var(--gold);border-radius:18px;padding:50px 25px;text-align:center;background:radial-gradient(circle,#241d0c,#0a0a0a)}
+.cta h2{font-size:38px}.cta p{color:#ccc;margin:10px auto 25px;max-width:650px}
+.contact{display:grid;grid-template-columns:1fr 1fr;gap:25px}
+.contact-card{background:#111;border:1px solid #3d3219;border-radius:14px;padding:28px}
+.contact-card h3{color:var(--gold);margin-bottom:12px}.contact-card p{color:#ddd;margin:8px 0}
+footer{border-top:1px solid #332a16;text-align:center;padding:28px 6%;color:#888;font-size:13px}
+footer strong{color:var(--gold)}
+@media(max-width:850px){nav .links{display:none}.benefits{grid-template-columns:repeat(2,1fr)}.cars{grid-template-columns:1fr 1fr}.contact{grid-template-columns:1fr}}
+@media(max-width:560px){.benefits,.cars{grid-template-columns:1fr}.hero{min-height:65vh;padding-top:60px}.section{padding-top:50px}.title h2,.cta h2{font-size:30px}nav{padding:12px 4%}.whatsapp{font-size:12px;padding:9px 12px}}
+</style>
+</head>
+<body>
+<nav>
+  <a class="logo" href="#">MANOS CAR<span>CARROS & MOTOS</span></a>
+  <div class="links">
+    <a href="#veiculos">Veículos</a><a href="#sobre">Sobre nós</a><a href="#financiamento">Financiamento</a><a href="#contato">Contato</a>
+  </div>
+  <a class="whatsapp" href="https://wa.me/5551998640910" target="_blank">WhatsApp</a>
+</nav>
+
+<header class="hero">
+  <div class="hero-inner">
+    <div class="kicker">PORTO ALEGRE • RS</div>
+    <h1>Seu próximo <em>veículo</em> está aqui.</h1>
+    <p>Carros e motos selecionados, veículos próprios, financiamento e troca. Atendimento personalizado para você fazer um ótimo negócio.</p>
+    <div class="buttons">
+      <a class="btn gold" href="#veiculos">VER VEÍCULOS</a>
+      <a class="btn" href="https://wa.me/5551998640910?text=Olá%20Manos%20Car!%20Gostaria%20de%20saber%20quais%20veículos%20estão%20disponíveis." target="_blank">FALAR NO WHATSAPP</a>
+    </div>
+  </div>
+</header>
+
+<section class="section">
+  <div class="title"><small>POR QUE A MANOS CAR?</small><h2>Negócio com confiança</h2></div>
+  <div class="benefits">
+    <div class="benefit"><div class="icon">🚗</div><h3>Veículos próprios</h3><p>Carros e motos selecionados para venda.</p></div>
+    <div class="benefit"><div class="icon">🔄</div><h3>Aceitamos troca</h3><p>Avalie seu veículo como parte do negócio.</p></div>
+    <div class="benefit"><div class="icon">💳</div><h3>Financiamento</h3><p>Consulte as opções disponíveis.</p></div>
+    <div class="benefit"><div class="icon">🤝</div><h3>Atendimento</h3><p>Atendimento personalizado e transparente.</p></div>
+  </div>
+</section>
+
+<section class="section" id="veiculos">
+  <div class="title"><small>ESTOQUE</small><h2>Veículos em destaque</h2></div>
+  <div class="cars">
+    <article class="car"><div class="car-img">FOTO DO VEÍCULO</div><div class="car-body"><h3>Seu próximo carro</h3><div class="meta">Ano • KM • Câmbio • Combustível</div><div class="price">R$ Consulte</div><a class="btn gold" href="https://wa.me/5551998640910?text=Tenho%20interesse%20em%20um%20carro." target="_blank">TENHO INTERESSE</a></div></article>
+    <article class="car"><div class="car-img">FOTO DO VEÍCULO</div><div class="car-body"><h3>Sua próxima moto</h3><div class="meta">Ano • KM • Câmbio • Combustível</div><div class="price">R$ Consulte</div><a class="btn gold" href="https://wa.me/5551998640910?text=Tenho%20interesse%20em%20uma%20moto." target="_blank">TENHO INTERESSE</a></div></article>
+    <article class="car"><div class="car-img">NOVO ESTOQUE</div><div class="car-body"><h3>Veículo em destaque</h3><div class="meta">Ano • KM • Câmbio • Combustível</div><div class="price">R$ Consulte</div><a class="btn gold" href="https://wa.me/5551998640910?text=Quero%20ver%20o%20estoque%20da%20Manos%20Car." target="_blank">TENHO INTERESSE</a></div></article>
+  </div>
+</section>
+
+<section class="cta" id="financiamento">
+  <h2>Realize o seu negócio.</h2>
+  <p>Quer financiar ou usar seu veículo na troca? Fale com a Manos Car e consulte as condições para o veículo que você procura.</p>
+  <a class="btn gold" href="https://wa.me/5551998640910?text=Olá!%20Quero%20simular%20um%20financiamento%20ou%20avaliar%20meu%20veículo%20para%20troca." target="_blank">SIMULAR PELO WHATSAPP</a>
+</section>
+
+<section class="section" id="sobre">
+  <div class="title"><small>MANOS CAR</small><h2>Mais que uma loja, uma parceria.</h2></div>
+  <div class="contact">
+    <div class="contact-card"><h3>Sobre nós</h3><p>A Manos Car trabalha com carros e motos próprios, buscando oferecer veículos selecionados e uma experiência de compra segura, elegante e transparente.</p><p>Atendimento em Porto Alegre – RS.</p></div>
+    <div class="contact-card" id="contato"><h3>Entre em contato</h3><p>📱 <strong>(51) 99864-0910</strong></p><p>📍 Porto Alegre – RS</p><p>🚗 Carros e motos</p><p>💳 Financiamento • 🔄 Troca</p><a class="btn gold" href="https://wa.me/5551998640910" target="_blank" style="display:inline-block;margin-top:12px">FALAR NO WHATSAPP</a></div>
+  </div>
+</section>
+
+<footer><strong>MANOS CAR</strong> • CARROS & MOTOS • PORTO ALEGRE – RS<br>Sonhe • Escolha • Conquiste</footer>
+</body>
+</html>
